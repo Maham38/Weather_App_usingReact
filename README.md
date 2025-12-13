@@ -99,7 +99,3 @@ The app is designed to work on:
 - Mobile (up to 767px)
 
 
-
----
-
-⭐ **If you found this project helpful, please give it a star!** ⭐
