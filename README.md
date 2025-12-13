@@ -1,18 +1,27 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Weather App - React
+A beautiful and responsive weather application built with React that provides real-time weather information for cities worldwide.
+Features
+•	City Search - Get weather data for any city
+•	Temperature Display - Shows current temperature in Celsius
+•	Humidity Information - Displays current humidity percentage
+•	 Wind Speed - Shows wind speed in appropriate units
+•	Weather Icons - Dynamic icons based on weather conditions
+•	Responsive Design - Works on all device sizes
+•	Modern UI - Gradient background with clean layout
+ Technologies Used
+•	React - Frontend framework
+•	Vite - Build tool and development server
+•	CSS3 - Styling with modern CSS features
+•	OpenWeatherMap API - Weather data provider
+•	Git & GitHub - Version control
+API Configuration
+The app uses OpenWeatherMap API with the following configuration:
+•	Base URL: https://api.openweathermap.org/data/2.5/weather
+•	Units: Metric (Celsius)
+•	Parameters: City name, API key
+•	Response: JSON format with weather data
+Responsive Design
+The app is designed to work on:
+•	Desktop (1024px and above)
+•	Tablet (768px - 1023px)
+•	Mobile (up to 767px)
