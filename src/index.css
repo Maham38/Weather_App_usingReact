@@ -1,0 +1,13 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.app{
+  min-height: 100vh;
+
+  display: grid;
+  
+  background: linear-gradient(rgb(185, 239, 242), rgb(161, 196, 228) );
+  
+}
